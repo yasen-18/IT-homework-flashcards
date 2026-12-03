@@ -32,7 +32,7 @@ zwei|две
 drei|три
 vier|четири
 fünf|пет
-sechs|шест||Произнася се „зекс“.
+sechs|шест
 sieben|седем
 acht|осем
 neun|девет
@@ -389,7 +389,7 @@ der Vater|баща|die Väter
 die Mutter|майка|die Mütter
 der Sohn|син|die Söhne
 die Tochter|дъщеря|die Töchter
-der Cousin|братовчед|die Cousins||Произнася се „кузен“, както на френски.
+der Cousin|братовчед|die Cousins
 die Cousine|братовчедка|die Cousinen
 die Großeltern|баба и дядо|nur Pl.
 die Großmutter|баба|die Großmütter||Разговорно: die Oma.

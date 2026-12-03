@@ -255,9 +255,6 @@ smenu.addEventListener('keydown', e => {
 });
 document.addEventListener('pointerdown', e => { if (!smenu.hidden && !smenu.contains(e.target) && !startBtn.contains(e.target)) setMenu(false); });
 
-function tick() { const d = new Date(); $('#clock').textContent = pad(d.getHours()) + ':' + pad(d.getMinutes()); }
-tick(); setInterval(tick, 15000);
-
 const announce = t => { const l = $('#live'); if (!l) return; l.textContent = ''; setTimeout(() => { l.textContent = t; }, 40); };
 let timer = null;
 function render() {

@@ -222,9 +222,6 @@ select.xsel:hover{border-color:#3C7FB1}
 .task svg{width:16px;height:16px;flex:none}
 .task[aria-pressed="true"]{background:linear-gradient(180deg,#1E52B7 0%,#1C4DAE 100%);box-shadow:inset 1px 1px 2px rgba(0,0,0,.45)}
 .task:focus-visible{outline:1px dotted #fff;outline-offset:-4px}
-.tray{flex:none;display:flex;align-items:center;gap:6px;padding:0 calc(12px + env(safe-area-inset-right,0px)) 0 10px;color:#fff;font-size:12px;border-left:1px solid #1042AF;box-shadow:inset 1px 0 1px #18BBFF;
-  background:linear-gradient(180deg,#0C59B9 1%,#139EE9 6%,#18B5F2 10%,#139BEB 14%,#1290E8 19%,#0D8DEA 63%,#0D9FF1 81%,#0F9EED 88%,#119BE9 91%,#1392E2 94%,#137ED7 97%,#095BC9 100%)}
-.clock{min-width:44px;text-align:center;text-shadow:1px 1px #0A4A8F}
 .smenu{position:fixed;z-index:65;left:env(safe-area-inset-left,0px);bottom:calc(var(--tb) + env(safe-area-inset-bottom,0px));width:min(400px,100vw);border-radius:8px 8px 0 0;overflow:hidden;background:#1F5ED8;box-shadow:4px -2px 12px rgba(0,0,0,.45);border:1px solid #0A3FB4;animation:winopen .12s ease-out}
 .smenu header{display:flex;align-items:center;gap:10px;padding:8px 10px;color:#fff;font-family:var(--f-title);font-size:16px;font-weight:700;text-shadow:1px 1px #0F1089;
   background:linear-gradient(180deg,#1868CE 0%,#0E60CB 12%,#0E60CB 20%,#1164CF 32%,#1667CF 33%,#1B6CD3 47%,#1E70D9 54%,#2476DC 60%,#297AE0 65%,#3482E3 77%,#3786E5 79%,#428EE9 90%,#4791EB 100%)}
