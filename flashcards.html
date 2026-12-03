@@ -59,15 +59,15 @@
         <div class="card" id="card" onclick="flipCard()">
           <p class="small info"></p>
           <p class="word" id="card-word"></p>
-          <p class="small" id="card-hint">Click the card to see the answer</p>
+          <p class="small" id="card-hint">Click the card or press Space to see the answer</p>
           <div id="card-back">
             <p class="answer" id="card-answer"></p>
             <p id="card-plural"></p>
           </div>
         </div>
         <div class="buttons">
-          <button onclick="nextWord()">I don't know</button>
-          <button onclick="knowWord()">I know it</button>
+          <button onclick="nextWord()">← I don't know</button>
+          <button onclick="knowWord()">I know it →</button>
         </div>
       </div>
 
@@ -95,7 +95,7 @@
       <div id="mode-articles">
         <p class="small info"></p>
         <p class="word" id="articles-word"></p>
-        <p id="articles-english"></p>
+        <p id="articles-bulgarian"></p>
         <div class="buttons">
           <button onclick="checkArticle('der')">der</button>
           <button onclick="checkArticle('die')">die</button>
@@ -107,7 +107,7 @@
       <div id="mode-dictionary">
         <input id="search" placeholder="Search..." oninput="drawDictionary()">
         <table>
-          <thead><tr><th>German</th><th>Plural</th><th>English</th></tr></thead>
+          <thead><tr><th>German</th><th>Plural</th><th>Bulgarian</th></tr></thead>
           <tbody id="rows"></tbody>
         </table>
       </div>

@@ -1,6 +1,6 @@
 # School helper
 
-A small school website with German-English flashcards and a to-do list.
+A small school website with German-Bulgarian flashcards and a to-do list.
 
 Live site: https://matcub.github.io/ficwaffle.github.io/
 

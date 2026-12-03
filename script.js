@@ -111,7 +111,7 @@ function nextWord() {
 
 function showCard() {
   get("card-word").textContent = current.de;
-  get("card-answer").textContent = current.en;
+  get("card-answer").textContent = current.bg;
   get("card-plural").textContent = current.plural ? "Plural: " + current.plural : "";
   turnCard(false);
 }
@@ -152,7 +152,7 @@ function showQuiz() {
   get("quiz-word").textContent = current.de;
   const buttons = document.querySelectorAll(".option");
   for (let i = 0; i < 4; i++) {
-    buttons[i].textContent = options[i].en;
+    buttons[i].textContent = options[i].bg;
   }
 }
 
@@ -162,7 +162,7 @@ function checkQuiz(number) {
   if (options[number] === current) {
     showResult(true, "Correct!");
   } else {
-    showResult(false, "Wrong! The answer is: " + current.en);
+    showResult(false, "Wrong! The answer is: " + current.bg);
   }
 }
 
@@ -170,7 +170,7 @@ function checkQuiz(number) {
 // ===== Write =====
 
 function showWrite() {
-  get("write-word").textContent = current.en;
+  get("write-word").textContent = current.bg;
   get("write-tip").textContent = isNoun(current) ? "Write it in German with der, die or das" : "Write it in German";
   get("answer").value = "";
   get("answer").focus();
@@ -199,7 +199,7 @@ function checkWrite() {
 function showArticles() {
   const noun = current.de.slice(4);    // the word without "der ", "die " or "das "
   get("articles-word").textContent = "___ " + noun;
-  get("articles-english").textContent = current.en;
+  get("articles-bulgarian").textContent = current.bg;
 }
 
 function checkArticle(article) {
@@ -222,11 +222,11 @@ function drawDictionary() {
   rows.innerHTML = "";    // remove the old rows
 
   for (const word of lessonWords()) {
-    if (word.de.toLowerCase().includes(text) || word.en.toLowerCase().includes(text)) {
+    if (word.de.toLowerCase().includes(text) || word.bg.toLowerCase().includes(text)) {
       const row = rows.insertRow();
       row.insertCell().textContent = word.de;
       row.insertCell().textContent = word.plural || "";
-      row.insertCell().textContent = word.en;
+      row.insertCell().textContent = word.bg;
       if (learned.includes(word.de)) {
         row.className = "learned";
       }
@@ -270,6 +270,26 @@ function updateClock() {
   const minutes = String(now.getMinutes()).padStart(2, "0");
   get("clock").textContent = now.getHours() + ":" + minutes;
 }
+
+
+// ===== Keyboard for the flashcards =====
+// Space = turn the card, Right arrow = I know it, Left arrow = I don't know
+
+document.addEventListener("keydown", (event) => {
+  // Only in Flashcards mode, and not while the lesson list is selected
+  if (mode !== "cards" || event.target.tagName === "SELECT") return;
+
+  if (event.key === " ") {
+    event.preventDefault();    // stop Space from clicking a button or scrolling
+    flipCard();
+  }
+  if (event.key === "ArrowRight") {
+    knowWord();
+  }
+  if (event.key === "ArrowLeft") {
+    nextWord();
+  }
+});
 
 
 // ===== Start the page =====
