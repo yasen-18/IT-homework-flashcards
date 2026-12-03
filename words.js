@@ -1,495 +1,494 @@
-// All the words for the flashcards.
-// de = German, bg = Bulgarian, plural = plural form (only for nouns)
-
-const words = [
-  // Lesson 1
-  { lesson: 1, topic: "Greetings", de: "Hallo!", bg: "Здравей!" },
-  { lesson: 1, topic: "Greetings", de: "Hi!", bg: "Здрасти!" },
-  { lesson: 1, topic: "Greetings", de: "Grüß dich!", bg: "Здравей!" },
-  { lesson: 1, topic: "Greetings", de: "Tschüss!", bg: "Чао!" },
-  { lesson: 1, topic: "Greetings", de: "Bis bald!", bg: "До скоро!" },
-  { lesson: 1, topic: "Greetings", de: "Guten Morgen!", bg: "Добро утро!" },
-  { lesson: 1, topic: "Greetings", de: "Guten Tag!", bg: "Добър ден!" },
-  { lesson: 1, topic: "Greetings", de: "Guten Abend!", bg: "Добър вечер!" },
-  { lesson: 1, topic: "Greetings", de: "Gute Nacht!", bg: "Лека нощ!" },
-  { lesson: 1, topic: "Greetings", de: "Auf Wiedersehen!", bg: "Довиждане!" },
-
-  { lesson: 1, topic: "How are you?", de: "Wie geht es dir?", bg: "Как си?" },
-  { lesson: 1, topic: "How are you?", de: "Wie geht es Ihnen?", bg: "Как сте?" },
-  { lesson: 1, topic: "How are you?", de: "Ausgezeichnet.", bg: "Отлично." },
-  { lesson: 1, topic: "How are you?", de: "Gut.", bg: "Добре." },
-  { lesson: 1, topic: "How are you?", de: "Fantastisch.", bg: "Фантастично." },
-  { lesson: 1, topic: "How are you?", de: "Prima.", bg: "Чудесно." },
-  { lesson: 1, topic: "How are you?", de: "Super.", bg: "Супер." },
-  { lesson: 1, topic: "How are you?", de: "Toll.", bg: "Страхотно." },
-  { lesson: 1, topic: "How are you?", de: "Es geht.", bg: "Бива." },
-  { lesson: 1, topic: "How are you?", de: "Nicht besonders gut.", bg: "Не особено добре." },
-  { lesson: 1, topic: "How are you?", de: "So lala.", bg: "Горе-долу." },
-  { lesson: 1, topic: "How are you?", de: "Katastrophal.", bg: "Катастрофално." },
-  { lesson: 1, topic: "How are you?", de: "Schlecht.", bg: "Зле." },
-
-  { lesson: 1, topic: "Numbers", de: "null", bg: "нула" },
-  { lesson: 1, topic: "Numbers", de: "eins", bg: "едно" },
-  { lesson: 1, topic: "Numbers", de: "zwei", bg: "две" },
-  { lesson: 1, topic: "Numbers", de: "drei", bg: "три" },
-  { lesson: 1, topic: "Numbers", de: "vier", bg: "четири" },
-  { lesson: 1, topic: "Numbers", de: "fünf", bg: "пет" },
-  { lesson: 1, topic: "Numbers", de: "sechs", bg: "шест" },
-  { lesson: 1, topic: "Numbers", de: "sieben", bg: "седем" },
-  { lesson: 1, topic: "Numbers", de: "acht", bg: "осем" },
-  { lesson: 1, topic: "Numbers", de: "neun", bg: "девет" },
-  { lesson: 1, topic: "Numbers", de: "zehn", bg: "десет" },
-  { lesson: 1, topic: "Numbers", de: "elf", bg: "единайсет" },
-  { lesson: 1, topic: "Numbers", de: "zwölf", bg: "дванайсет" },
-  { lesson: 1, topic: "Numbers", de: "zwanzig", bg: "двайсет" },
-  { lesson: 1, topic: "Numbers", de: "dreißig", bg: "трийсет" },
-  { lesson: 1, topic: "Numbers", de: "vierzig", bg: "четиридесет" },
-  { lesson: 1, topic: "Numbers", de: "fünfzig", bg: "петдесет" },
-  { lesson: 1, topic: "Numbers", de: "sechzig", bg: "шейсет" },
-  { lesson: 1, topic: "Numbers", de: "siebzig", bg: "седемдесет" },
-  { lesson: 1, topic: "Numbers", de: "achtzig", bg: "осемдесет" },
-  { lesson: 1, topic: "Numbers", de: "neunzig", bg: "деветдесет" },
-  { lesson: 1, topic: "Numbers", de: "hundert", bg: "сто" },
-
-  { lesson: 1, topic: "Question words", de: "wo", bg: "къде" },
-  { lesson: 1, topic: "Question words", de: "Wo wohnst du?", bg: "Къде живееш?" },
-  { lesson: 1, topic: "Question words", de: "wie", bg: "как" },
-  { lesson: 1, topic: "Question words", de: "Wie heißt du?", bg: "Как се казваш?" },
-  { lesson: 1, topic: "Question words", de: "Wie alt bist du?", bg: "На колко си години?" },
-  { lesson: 1, topic: "Question words", de: "Wie ist deine Handynummer?", bg: "Какъв е мобилният ти номер?" },
-  { lesson: 1, topic: "Question words", de: "was", bg: "какво" },
-  { lesson: 1, topic: "Question words", de: "Was studierst du?", bg: "Какво следваш?" },
-  { lesson: 1, topic: "Question words", de: "woher", bg: "откъде" },
-  { lesson: 1, topic: "Question words", de: "Woher kommst du?", bg: "Откъде си?" },
-
-  { lesson: 1, topic: "Important words", de: "arbeiten", bg: "работя" },
-  { lesson: 1, topic: "Important words", de: "Sie arbeitet als Kellnerin.", bg: "Тя работи като сервитьорка." },
-  { lesson: 1, topic: "Important words", de: "der Beruf", bg: "професия", plural: "die Berufe" },
-  { lesson: 1, topic: "Important words", de: "Er ist Lehrer von Beruf.", bg: "Той е учител по професия." },
-  { lesson: 1, topic: "Important words", de: "Er ist Ingenieur von Beruf.", bg: "Той е инженер по професия." },
-  { lesson: 1, topic: "Important words", de: "buchstabieren", bg: "произнасям буква по буква" },
-  { lesson: 1, topic: "Important words", de: "Buchstabieren Sie bitte!", bg: "Кажете го буква по буква, моля!" },
-  { lesson: 1, topic: "Important words", de: "heißen", bg: "казвам се" },
-  { lesson: 1, topic: "Important words", de: "Ich heiße …", bg: "Казвам се …" },
-  { lesson: 1, topic: "Important words", de: "das Hobby", bg: "хоби", plural: "die Hobbys" },
-  { lesson: 1, topic: "Important words", de: "Mein Hobby ist Sport.", bg: "Моето хоби е спортът." },
-  { lesson: 1, topic: "Important words", de: "Mein Hobby sind Computerspiele.", bg: "Моето хоби са компютърните игри." },
-  { lesson: 1, topic: "Important words", de: "kommen", bg: "идвам" },
-  { lesson: 1, topic: "Important words", de: "Ich komme aus …", bg: "Идвам от …" },
-  { lesson: 1, topic: "Important words", de: "Deutschland", bg: "Германия" },
-  { lesson: 1, topic: "Important words", de: "England", bg: "Англия" },
-  { lesson: 1, topic: "Important words", de: "Frankreich", bg: "Франция" },
-  { lesson: 1, topic: "Important words", de: "Italien", bg: "Италия" },
-  { lesson: 1, topic: "Important words", de: "Österreich", bg: "Австрия" },
-  { lesson: 1, topic: "Important words", de: "Bulgarien", bg: "България" },
-  { lesson: 1, topic: "Important words", de: "mögen", bg: "харесвам" },
-  { lesson: 1, topic: "Important words", de: "Ich mag …", bg: "Харесвам …" },
-  { lesson: 1, topic: "Important words", de: "Filme", bg: "филми" },
-  { lesson: 1, topic: "Important words", de: "Musik", bg: "музика" },
-  { lesson: 1, topic: "Important words", de: "Sport", bg: "спорт" },
-  { lesson: 1, topic: "Important words", de: "sein", bg: "съм" },
-  { lesson: 1, topic: "Important words", de: "Ich bin …", bg: "Аз съм …" },
-  { lesson: 1, topic: "Important words", de: "Mein Name ist …", bg: "Моето име е …" },
-  { lesson: 1, topic: "Important words", de: "… Jahre alt sein", bg: "… години съм" },
-  { lesson: 1, topic: "Important words", de: "Ich bin 15 Jahre alt.", bg: "На 15 години съм." },
-  { lesson: 1, topic: "Important words", de: "Er ist Schüler.", bg: "Той е ученик." },
-  { lesson: 1, topic: "Important words", de: "Sie ist Schülerin.", bg: "Тя е ученичка." },
-  { lesson: 1, topic: "Important words", de: "Er ist Student.", bg: "Той е студент." },
-  { lesson: 1, topic: "Important words", de: "studieren", bg: "следвам" },
-  { lesson: 1, topic: "Important words", de: "Ich studiere Informatik.", bg: "Следвам информатика." },
-  { lesson: 1, topic: "Important words", de: "wohnen", bg: "живея" },
-  { lesson: 1, topic: "Important words", de: "Ich wohne in Berlin.", bg: "Живея в Берлин." },
-  { lesson: 1, topic: "Important words", de: "ja", bg: "да" },
-  { lesson: 1, topic: "Important words", de: "nein", bg: "не" },
-
-  // Lesson 2
-  { lesson: 2, topic: "School subjects", de: "das Fach", bg: "предмет", plural: "die Fächer" },
-  { lesson: 2, topic: "School subjects", de: "die Biologie", bg: "биология" },
-  { lesson: 2, topic: "School subjects", de: "die Chemie", bg: "химия" },
-  { lesson: 2, topic: "School subjects", de: "das Deutsch", bg: "немски език" },
-  { lesson: 2, topic: "School subjects", de: "das Englisch", bg: "английски език" },
-  { lesson: 2, topic: "School subjects", de: "die Erdkunde", bg: "география" },
-  { lesson: 2, topic: "School subjects", de: "die Geschichte", bg: "история", plural: "die Geschichten" },
-  { lesson: 2, topic: "School subjects", de: "die Informatik", bg: "информатика" },
-  { lesson: 2, topic: "School subjects", de: "die Kunst", bg: "изкуство" },
-  { lesson: 2, topic: "School subjects", de: "die Mathematik", bg: "математика" },
-  { lesson: 2, topic: "School subjects", de: "die Physik", bg: "физика" },
-  { lesson: 2, topic: "School subjects", de: "die Religion", bg: "религия" },
-  { lesson: 2, topic: "School subjects", de: "der Sport", bg: "спорт, физкултура" },
-
-  { lesson: 2, topic: "Days of the week", de: "der Montag", bg: "понеделник", plural: "die Montage" },
-  { lesson: 2, topic: "Days of the week", de: "der Dienstag", bg: "вторник", plural: "die Dienstage" },
-  { lesson: 2, topic: "Days of the week", de: "der Mittwoch", bg: "сряда", plural: "die Mittwoche" },
-  { lesson: 2, topic: "Days of the week", de: "der Donnerstag", bg: "четвъртък", plural: "die Donnerstage" },
-  { lesson: 2, topic: "Days of the week", de: "der Freitag", bg: "петък", plural: "die Freitage" },
-  { lesson: 2, topic: "Days of the week", de: "der Samstag", bg: "събота", plural: "die Samstage" },
-  { lesson: 2, topic: "Days of the week", de: "der Sonntag", bg: "неделя", plural: "die Sonntage" },
-
-  { lesson: 2, topic: "Time", de: "beginnen", bg: "започвам" },
-  { lesson: 2, topic: "Time", de: "dauern", bg: "трая, продължавам" },
-  { lesson: 2, topic: "Time", de: "das Ende", bg: "край", plural: "die Enden" },
-  { lesson: 2, topic: "Time", de: "zu Ende sein", bg: "свършва, приключва" },
-  { lesson: 2, topic: "Time", de: "halb", bg: "половин" },
-  { lesson: 2, topic: "Time", de: "halb neun", bg: "осем и половина" },
-  { lesson: 2, topic: "Time", de: "nach", bg: "след" },
-  { lesson: 2, topic: "Time", de: "nach neun", bg: "след девет" },
-  { lesson: 2, topic: "Time", de: "spät", bg: "късен, късно" },
-  { lesson: 2, topic: "Time", de: "Wie spät ist es?", bg: "Колко е часът?" },
-  { lesson: 2, topic: "Time", de: "die Stunde", bg: "час", plural: "die Stunden" },
-  { lesson: 2, topic: "Time", de: "die Uhr", bg: "часовник", plural: "die Uhren" },
-  { lesson: 2, topic: "Time", de: "um 8 Uhr", bg: "в 8 часа" },
-  { lesson: 2, topic: "Time", de: "Um wie viel Uhr?", bg: "В колко часа?" },
-  { lesson: 2, topic: "Time", de: "das Viertel", bg: "четвърт", plural: "die Viertel" },
-  { lesson: 2, topic: "Time", de: "Es ist Viertel vor drei.", bg: "Три без петнайсет е." },
-  { lesson: 2, topic: "Time", de: "von … bis", bg: "от … до" },
-  { lesson: 2, topic: "Time", de: "vor", bg: "пред, преди" },
-  { lesson: 2, topic: "Time", de: "vor eins", bg: "преди един" },
-  { lesson: 2, topic: "Time", de: "wann", bg: "кога" },
-  { lesson: 2, topic: "Time", de: "die Woche", bg: "седмица", plural: "die Wochen" },
-  { lesson: 2, topic: "Time", de: "in der Woche", bg: "през седмицата" },
-
-  { lesson: 2, topic: "At school", de: "die Aufgabe", bg: "задача", plural: "die Aufgaben" },
-  { lesson: 2, topic: "At school", de: "Aufgaben lösen", bg: "решавам задачи" },
-  { lesson: 2, topic: "At school", de: "die Aussprache", bg: "произношение", plural: "die Aussprachen" },
-  { lesson: 2, topic: "At school", de: "die Aussprache üben", bg: "упражнявам произношението" },
-  { lesson: 2, topic: "At school", de: "das Bild", bg: "картина", plural: "die Bilder" },
-  { lesson: 2, topic: "At school", de: "Bilder malen", bg: "рисувам картини" },
-  { lesson: 2, topic: "At school", de: "der Computer", bg: "компютър", plural: "die Computer" },
-  { lesson: 2, topic: "At school", de: "am Computer arbeiten", bg: "работя на компютъра" },
-  { lesson: 2, topic: "At school", de: "der Dialog", bg: "диалог", plural: "die Dialoge" },
-  { lesson: 2, topic: "At school", de: "Dialoge spielen", bg: "разигравам диалози" },
-  { lesson: 2, topic: "At school", de: "das Experiment", bg: "експеримент", plural: "die Experimente" },
-  { lesson: 2, topic: "At school", de: "Experimente machen", bg: "правя експерименти" },
-  { lesson: 2, topic: "At school", de: "die Gymnastik", bg: "гимнастика" },
-  { lesson: 2, topic: "At school", de: "Gymnastik machen", bg: "правя гимнастика" },
-  { lesson: 2, topic: "At school", de: "das Internet", bg: "интернет" },
-  { lesson: 2, topic: "At school", de: "im Internet surfen", bg: "сърфирам в интернет" },
-  { lesson: 2, topic: "At school", de: "das Labor", bg: "лаборатория", plural: "die Labore" },
-  { lesson: 2, topic: "At school", de: "im Labor arbeiten", bg: "работя в лаборатория" },
-  { lesson: 2, topic: "At school", de: "die Lektüre", bg: "четиво", plural: "die Lektüren" },
-  { lesson: 2, topic: "At school", de: "über Lektüren diskutieren", bg: "обсъждам литературни произведения" },
-  { lesson: 2, topic: "At school", de: "lernen", bg: "уча" },
-  { lesson: 2, topic: "At school", de: "die Literatur", bg: "литература" },
-  { lesson: 2, topic: "At school", de: "Literatur lesen", bg: "чета литературни произведения" },
-  { lesson: 2, topic: "At school", de: "malen", bg: "рисувам с бои, боядисвам" },
-  { lesson: 2, topic: "At school", de: "programmieren", bg: "програмирам" },
-  { lesson: 2, topic: "At school", de: "rechnen", bg: "смятам" },
-  { lesson: 2, topic: "At school", de: "der Satz", bg: "изречение", plural: "die Sätze" },
-  { lesson: 2, topic: "At school", de: "einen Satz bilden", bg: "образувам изречение" },
-  { lesson: 2, topic: "At school", de: "der Text", bg: "текст", plural: "die Texte" },
-  { lesson: 2, topic: "At school", de: "turnen", bg: "правя гимнастика" },
-  { lesson: 2, topic: "At school", de: "die Vokabel", bg: "лексика, дума", plural: "die Vokabeln" },
-  { lesson: 2, topic: "At school", de: "Vokabeln lernen", bg: "уча думи" },
-  { lesson: 2, topic: "At school", de: "der Volleyball", bg: "волейбол" },
-  { lesson: 2, topic: "At school", de: "Volleyball spielen", bg: "играя волейбол" },
-  { lesson: 2, topic: "At school", de: "zeichnen", bg: "рисувам, скицирам" },
-
-  { lesson: 2, topic: "School things", de: "der Bleistift", bg: "молив", plural: "die Bleistifte" },
-  { lesson: 2, topic: "School things", de: "das Buch", bg: "книга", plural: "die Bücher" },
-  { lesson: 2, topic: "School things", de: "das Federmäppchen", bg: "несесер", plural: "die Federmäppchen" },
-  { lesson: 2, topic: "School things", de: "das Heft", bg: "тетрадка", plural: "die Hefte" },
-  { lesson: 2, topic: "School things", de: "der Kugelschreiber", bg: "химикалка", plural: "die Kugelschreiber" },
-  { lesson: 2, topic: "School things", de: "das Lineal", bg: "линийка", plural: "die Lineale" },
-  { lesson: 2, topic: "School things", de: "das Notizbuch", bg: "бележник", plural: "die Notizbücher" },
-  { lesson: 2, topic: "School things", de: "der Ordner", bg: "папка, класьор", plural: "die Ordner" },
-  { lesson: 2, topic: "School things", de: "der Radiergummi", bg: "гумичка", plural: "die Radiergummis" },
-  { lesson: 2, topic: "School things", de: "die Schultasche", bg: "училищна чанта", plural: "die Schultaschen" },
-  { lesson: 2, topic: "School things", de: "der Spitzer", bg: "острилка", plural: "die Spitzer" },
-  { lesson: 2, topic: "School things", de: "das Tablet", bg: "таблет", plural: "die Tablets" },
-  { lesson: 2, topic: "School things", de: "der Taschenrechner", bg: "джобен калкулатор", plural: "die Taschenrechner" },
-  { lesson: 2, topic: "School things", de: "die Turnhose", bg: "спортни панталони", plural: "die Turnhosen" },
-  { lesson: 2, topic: "School things", de: "die Turnschuhe", bg: "спортни обувки, маратонки", plural: "only plural" },
-  { lesson: 2, topic: "School things", de: "der USB-Stick", bg: "флашка", plural: "die USB-Sticks" },
-  { lesson: 2, topic: "School things", de: "der Zeichenblock", bg: "блокче за рисуване", plural: "die Zeichenblöcke" },
-  { lesson: 2, topic: "School things", de: "der Zirkel", bg: "пергел", plural: "die Zirkel" },
-
-  { lesson: 2, topic: "Adjectives", de: "blöd", bg: "глупав, тъп" },
-  { lesson: 2, topic: "Adjectives", de: "cool", bg: "готин" },
-  { lesson: 2, topic: "Adjectives", de: "doof", bg: "тъп" },
-  { lesson: 2, topic: "Adjectives", de: "interessant", bg: "интересен" },
-  { lesson: 2, topic: "Adjectives", de: "klasse", bg: "супер" },
-  { lesson: 2, topic: "Adjectives", de: "langweilig", bg: "скучен" },
-  { lesson: 2, topic: "Adjectives", de: "leicht", bg: "лесен" },
-  { lesson: 2, topic: "Adjectives", de: "nötig", bg: "нужен" },
-  { lesson: 2, topic: "Adjectives", de: "schwer", bg: "сложен, тежък" },
-  { lesson: 2, topic: "Adjectives", de: "schwierig", bg: "труден" },
-  { lesson: 2, topic: "Adjectives", de: "toll", bg: "страхотен" },
-  { lesson: 2, topic: "Adjectives", de: "unnötig", bg: "ненужен, непотребен" },
-
-  { lesson: 2, topic: "School rooms", de: "die Aula", bg: "аула", plural: "die Aulen" },
-  { lesson: 2, topic: "School rooms", de: "die Bibliothek", bg: "библиотека", plural: "die Bibliotheken" },
-  { lesson: 2, topic: "School rooms", de: "die Cafeteria", bg: "ресторант на самообслужване", plural: "die Cafeterias" },
-  { lesson: 2, topic: "School rooms", de: "das Chemielabor", bg: "лаборатория по химия", plural: "die Chemielabore" },
-  { lesson: 2, topic: "School rooms", de: "der Informatikraum", bg: "зала за информатика", plural: "die Informatikräume" },
-  { lesson: 2, topic: "School rooms", de: "das Lehrerzimmer", bg: "учителска стая", plural: "die Lehrerzimmer" },
-  { lesson: 2, topic: "School rooms", de: "das Sekretariat", bg: "секретариат", plural: "die Sekretariate" },
-  { lesson: 2, topic: "School rooms", de: "die Sporthalle", bg: "спортна зала", plural: "die Sporthallen" },
-  { lesson: 2, topic: "School rooms", de: "die Toilette", bg: "тоалетна", plural: "die Toiletten" },
-  { lesson: 2, topic: "School rooms", de: "die Treppe", bg: "стълби", plural: "die Treppen" },
-
-  { lesson: 2, topic: "Places", de: "das Erdgeschoss", bg: "партер", plural: "die Erdgeschosse" },
-  { lesson: 2, topic: "Places", de: "im Erdgeschoss", bg: "на партера" },
-  { lesson: 2, topic: "Places", de: "der Stock", bg: "етаж", plural: "die Stockwerke" },
-  { lesson: 2, topic: "Places", de: "im ersten Stock", bg: "на първия етаж" },
-  { lesson: 2, topic: "Places", de: "links", bg: "вляво, отляво" },
-  { lesson: 2, topic: "Places", de: "oben", bg: "горе" },
-  { lesson: 2, topic: "Places", de: "rechts", bg: "вдясно, отдясно" },
-  { lesson: 2, topic: "Places", de: "unten", bg: "долу" },
-
-  { lesson: 2, topic: "Important words", de: "brauchen", bg: "нуждая се" },
-  { lesson: 2, topic: "Important words", de: "finden", bg: "намирам" },
-  { lesson: 2, topic: "Important words", de: "Wie findest du das Fach?", bg: "Как намираш предмета?" },
-  { lesson: 2, topic: "Important words", de: "Ich finde das Fach langweilig.", bg: "Намирам предмета за скучен." },
-  { lesson: 2, topic: "Important words", de: "der Geldbeutel", bg: "портмоне", plural: "die Geldbeutel" },
-  { lesson: 2, topic: "Important words", de: "haben", bg: "имам" },
-  { lesson: 2, topic: "Important words", de: "die Pausenbrotbox", bg: "кутия за храна (закуска в училище)", plural: "die Pausenbrotboxen" },
-  { lesson: 2, topic: "Important words", de: "die Schule", bg: "училище", plural: "die Schulen" },
-  { lesson: 2, topic: "Important words", de: "Spaß machen", bg: "доставям удоволствие" },
-  { lesson: 2, topic: "Important words", de: "Das macht mir Spaß.", bg: "Това ми доставя удоволствие." },
-  { lesson: 2, topic: "Important words", de: "der Stundenplan", bg: "седмична програма", plural: "die Stundenpläne" },
-  { lesson: 2, topic: "Important words", de: "suchen", bg: "търся" },
-  { lesson: 2, topic: "Important words", de: "der Unterricht", bg: "учебен час, обучение, занятия" },
-  { lesson: 2, topic: "Important words", de: "die Zahl", bg: "число", plural: "die Zahlen" },
-
-  // Lesson 3
-  { lesson: 3, topic: "Food", de: "der Apfel", bg: "ябълка", plural: "die Äpfel" },
-  { lesson: 3, topic: "Food", de: "die Banane", bg: "банан", plural: "die Bananen" },
-  { lesson: 3, topic: "Food", de: "die Bratwurst", bg: "братвурст (пържена наденица)", plural: "die Bratwürste" },
-  { lesson: 3, topic: "Food", de: "das Brot", bg: "хляб", plural: "die Brote" },
-  { lesson: 3, topic: "Food", de: "das Brötchen", bg: "хлебче", plural: "die Brötchen" },
-  { lesson: 3, topic: "Food", de: "die Butter", bg: "масло" },
-  { lesson: 3, topic: "Food", de: "das Ei", bg: "яйце", plural: "die Eier" },
-  { lesson: 3, topic: "Food", de: "der Fisch", bg: "риба", plural: "die Fische" },
-  { lesson: 3, topic: "Food", de: "das Fleisch", bg: "месо" },
-  { lesson: 3, topic: "Food", de: "das Gemüse", bg: "зеленчуци" },
-  { lesson: 3, topic: "Food", de: "die Gurke", bg: "краставица", plural: "die Gurken" },
-  { lesson: 3, topic: "Food", de: "der Hamburger", bg: "хамбургер", plural: "die Hamburger" },
-  { lesson: 3, topic: "Food", de: "der Honig", bg: "мед" },
-  { lesson: 3, topic: "Food", de: "der Joghurt", bg: "кисело мляко, йогурт", plural: "die Joghurts" },
-  { lesson: 3, topic: "Food", de: "die Kartoffel", bg: "картоф", plural: "die Kartoffeln" },
-  { lesson: 3, topic: "Food", de: "der Kaffee", bg: "кафе", plural: "die Kaffees" },
-  { lesson: 3, topic: "Food", de: "der Kakao", bg: "какао", plural: "die Kakaos" },
-  { lesson: 3, topic: "Food", de: "der Käse", bg: "сирене, кашкавал", plural: "die Käse" },
-  { lesson: 3, topic: "Food", de: "die Konfitüre", bg: "конфитюр", plural: "die Konfitüren" },
-  { lesson: 3, topic: "Food", de: "das Kotelett", bg: "котлет", plural: "die Koteletts" },
-  { lesson: 3, topic: "Food", de: "der Kuchen", bg: "сладкиш", plural: "die Kuchen" },
-  { lesson: 3, topic: "Food", de: "das Mehl", bg: "брашно" },
-  { lesson: 3, topic: "Food", de: "die Milch", bg: "мляко" },
-  { lesson: 3, topic: "Food", de: "der Milchreis", bg: "мляко с ориз" },
-  { lesson: 3, topic: "Food", de: "das Obst", bg: "плодове" },
-  { lesson: 3, topic: "Food", de: "der Paprika", bg: "чушка", plural: "die Paprika" },
-  { lesson: 3, topic: "Food", de: "der Pfannkuchen", bg: "палачинка, поничка", plural: "die Pfannkuchen" },
-  { lesson: 3, topic: "Food", de: "die Pizza", bg: "пица", plural: "die Pizzas" },
-  { lesson: 3, topic: "Food", de: "die Pommes frites", bg: "пържени картофи", plural: "only plural" },
-  { lesson: 3, topic: "Food", de: "das Rührei", bg: "бъркани яйца", plural: "die Rühreier" },
-  { lesson: 3, topic: "Food", de: "der Saft", bg: "сок", plural: "die Säfte" },
-  { lesson: 3, topic: "Food", de: "der Salat", bg: "салата", plural: "die Salate" },
-  { lesson: 3, topic: "Food", de: "die Salzstange", bg: "солета", plural: "die Salzstangen" },
-  { lesson: 3, topic: "Food", de: "der Schinken", bg: "шунка", plural: "die Schinken" },
-  { lesson: 3, topic: "Food", de: "das Schnitzel", bg: "шницел", plural: "die Schnitzel" },
-  { lesson: 3, topic: "Food", de: "die Schokolade", bg: "шоколад", plural: "die Schokoladen" },
-  { lesson: 3, topic: "Food", de: "der Schokoriegel", bg: "шоколадово блокче", plural: "die Schokoriegel" },
-  { lesson: 3, topic: "Food", de: "die Soße", bg: "сос", plural: "die Soßen" },
-  { lesson: 3, topic: "Food", de: "das Spiegelei", bg: "яйце на очи", plural: "die Spiegeleier" },
-  { lesson: 3, topic: "Food", de: "das Steak", bg: "пържола", plural: "die Steaks" },
-  { lesson: 3, topic: "Food", de: "die Suppe", bg: "супа", plural: "die Suppen" },
-  { lesson: 3, topic: "Food", de: "die Süßigkeiten", bg: "сладки, сладкиши", plural: "only plural" },
-  { lesson: 3, topic: "Food", de: "der Tee", bg: "чай", plural: "die Tees" },
-  { lesson: 3, topic: "Food", de: "die Tomate", bg: "домат", plural: "die Tomaten" },
-  { lesson: 3, topic: "Food", de: "die Wurst", bg: "салам, колбас", plural: "die Würste" },
-  { lesson: 3, topic: "Food", de: "der Zucker", bg: "захар" },
-
-  { lesson: 3, topic: "Meals", de: "die Mahlzeit", bg: "ядене, хранене", plural: "die Mahlzeiten" },
-  { lesson: 3, topic: "Meals", de: "das Frühstück", bg: "закуска", plural: "die Frühstücke" },
-  { lesson: 3, topic: "Meals", de: "zum Frühstück", bg: "на закуска" },
-  { lesson: 3, topic: "Meals", de: "frühstücken", bg: "закусвам" },
-  { lesson: 3, topic: "Meals", de: "das Mittagessen", bg: "обяд", plural: "die Mittagessen" },
-  { lesson: 3, topic: "Meals", de: "zu Mittag essen", bg: "обядвам" },
-  { lesson: 3, topic: "Meals", de: "das Abendessen", bg: "вечеря", plural: "die Abendessen" },
-  { lesson: 3, topic: "Meals", de: "zu Abend essen", bg: "вечерям" },
-
-  { lesson: 3, topic: "Times of day", de: "der Morgen", bg: "утро, сутрин", plural: "die Morgen" },
-  { lesson: 3, topic: "Times of day", de: "am Morgen", bg: "сутрин" },
-  { lesson: 3, topic: "Times of day", de: "der Mittag", bg: "обед, пладне", plural: "die Mittage" },
-  { lesson: 3, topic: "Times of day", de: "am Mittag", bg: "по обед" },
-  { lesson: 3, topic: "Times of day", de: "der Abend", bg: "вечер", plural: "die Abende" },
-  { lesson: 3, topic: "Times of day", de: "am Abend", bg: "вечер" },
-
-  { lesson: 3, topic: "Shops", de: "die Bäckerei", bg: "пекарна", plural: "die Bäckereien" },
-  { lesson: 3, topic: "Shops", de: "in der Bäckerei", bg: "в пекарната" },
-  { lesson: 3, topic: "Shops", de: "der Markt", bg: "пазар", plural: "die Märkte" },
-  { lesson: 3, topic: "Shops", de: "auf dem Markt", bg: "на пазара" },
-  { lesson: 3, topic: "Shops", de: "die Metzgerei", bg: "месарница", plural: "die Metzgereien" },
-  { lesson: 3, topic: "Shops", de: "in der Metzgerei", bg: "в месарницата" },
-  { lesson: 3, topic: "Shops", de: "der Supermarkt", bg: "супермаркет", plural: "die Supermärkte" },
-  { lesson: 3, topic: "Shops", de: "im Supermarkt", bg: "в супермаркета" },
-  { lesson: 3, topic: "Shops", de: "der Tante-Emma-Laden", bg: "квартална бакалия", plural: "die Tante-Emma-Läden" },
-  { lesson: 3, topic: "Shops", de: "im Tante-Emma-Laden", bg: "в кварталната бакалия" },
-
-  { lesson: 3, topic: "Places to eat", de: "das Café", bg: "кафене", plural: "die Cafés" },
-  { lesson: 3, topic: "Places to eat", de: "im Café", bg: "в кафенето" },
-  { lesson: 3, topic: "Places to eat", de: "die Imbissbude", bg: "снек-бар", plural: "die Imbissbuden" },
-  { lesson: 3, topic: "Places to eat", de: "an der Imbissbude", bg: "на снек-бара" },
-  { lesson: 3, topic: "Places to eat", de: "die Mensa", bg: "менза, стол", plural: "die Mensen" },
-  { lesson: 3, topic: "Places to eat", de: "in der Mensa", bg: "в мензата, в стола" },
-  { lesson: 3, topic: "Places to eat", de: "die Pizzeria", bg: "пицария", plural: "die Pizzerias" },
-  { lesson: 3, topic: "Places to eat", de: "in der Pizzeria", bg: "в пицарията" },
-  { lesson: 3, topic: "Places to eat", de: "das Restaurant", bg: "ресторант", plural: "die Restaurants" },
-  { lesson: 3, topic: "Places to eat", de: "im Restaurant", bg: "в ресторанта" },
-
-  { lesson: 3, topic: "Taste", de: "bitter", bg: "горчив" },
-  { lesson: 3, topic: "Taste", de: "fade", bg: "безвкусен, блудкав" },
-  { lesson: 3, topic: "Taste", de: "fett", bg: "тлъст, мазен" },
-  { lesson: 3, topic: "Taste", de: "mager", bg: "постен" },
-  { lesson: 3, topic: "Taste", de: "mild", bg: "без силно изразен вкус" },
-  { lesson: 3, topic: "Taste", de: "pikant", bg: "пикантен" },
-  { lesson: 3, topic: "Taste", de: "sauer", bg: "кисел" },
-  { lesson: 3, topic: "Taste", de: "salzig", bg: "солен" },
-  { lesson: 3, topic: "Taste", de: "scharf", bg: "лютив" },
-  { lesson: 3, topic: "Taste", de: "süß", bg: "сладък" },
-  { lesson: 3, topic: "Taste", de: "weich", bg: "мек" },
-  { lesson: 3, topic: "Taste", de: "würzig", bg: "ароматен" },
-
-  { lesson: 3, topic: "Important words", de: "alles", bg: "всичко" },
-  { lesson: 3, topic: "Important words", de: "Das ist alles.", bg: "Това е всичко." },
-  { lesson: 3, topic: "Important words", de: "bestellen", bg: "поръчвам" },
-  { lesson: 3, topic: "Important words", de: "essen", bg: "ям" },
-  { lesson: 3, topic: "Important words", de: "das Essen", bg: "ядене" },
-  { lesson: 3, topic: "Important words", de: "etwas", bg: "нещо" },
-  { lesson: 3, topic: "Important words", de: "Möchten Sie noch etwas?", bg: "Искате ли още нещо?" },
-  { lesson: 3, topic: "Important words", de: "gern", bg: "с удоволствие" },
-  { lesson: 3, topic: "Important words", de: "Ich hätte gern …", bg: "Бих искал …" },
-  { lesson: 3, topic: "Important words", de: "gesund", bg: "здрав" },
-  { lesson: 3, topic: "Important words", de: "das Haus", bg: "къща", plural: "die Häuser" },
-  { lesson: 3, topic: "Important words", de: "zu Hause", bg: "у дома" },
-  { lesson: 3, topic: "Important words", de: "immer", bg: "винаги" },
-  { lesson: 3, topic: "Important words", de: "kalt", bg: "студен" },
-  { lesson: 3, topic: "Important words", de: "kaufen", bg: "купувам" },
-  { lesson: 3, topic: "Important words", de: "kochen", bg: "готвя" },
-  { lesson: 3, topic: "Important words", de: "kosten", bg: "струвам" },
-  { lesson: 3, topic: "Important words", de: "Was kostet das?", bg: "Колко струва това?" },
-  { lesson: 3, topic: "Important words", de: "lange", bg: "дълго" },
-  { lesson: 3, topic: "Important words", de: "das Lieblingsessen", bg: "любима храна" },
-  { lesson: 3, topic: "Important words", de: "das Lieblingsgetränk", bg: "любима напитка", plural: "die Lieblingsgetränke" },
-  { lesson: 3, topic: "Important words", de: "oft", bg: "често" },
-  { lesson: 3, topic: "Important words", de: "selten", bg: "рядко" },
-  { lesson: 3, topic: "Important words", de: "trinken", bg: "пия" },
-  { lesson: 3, topic: "Important words", de: "der Vegetarier", bg: "вегетарианец", plural: "die Vegetarier" },
-  { lesson: 3, topic: "Important words", de: "warm", bg: "топъл" },
-  { lesson: 3, topic: "Important words", de: "wünschen", bg: "пожелавам" },
-  { lesson: 3, topic: "Important words", de: "Was wünschen Sie?", bg: "Какво ще желаете?" },
-
-  // Lesson 4
-  { lesson: 4, topic: "Family", de: "der Bruder", bg: "брат", plural: "die Brüder" },
-  { lesson: 4, topic: "Family", de: "die Schwester", bg: "сестра", plural: "die Schwestern" },
-  { lesson: 4, topic: "Family", de: "die Zwillingsschwester", bg: "сестра близначка", plural: "die Zwillingsschwestern" },
-  { lesson: 4, topic: "Family", de: "das Einzelkind", bg: "единствено дете", plural: "die Einzelkinder" },
-  { lesson: 4, topic: "Family", de: "die Geschwister", bg: "братя и сестри", plural: "only plural" },
-  { lesson: 4, topic: "Family", de: "die Eltern", bg: "родители", plural: "only plural" },
-  { lesson: 4, topic: "Family", de: "der Vater", bg: "баща", plural: "die Väter" },
-  { lesson: 4, topic: "Family", de: "die Mutter", bg: "майка", plural: "die Mütter" },
-  { lesson: 4, topic: "Family", de: "der Sohn", bg: "син", plural: "die Söhne" },
-  { lesson: 4, topic: "Family", de: "die Tochter", bg: "дъщеря", plural: "die Töchter" },
-  { lesson: 4, topic: "Family", de: "der Cousin", bg: "братовчед", plural: "die Cousins" },
-  { lesson: 4, topic: "Family", de: "die Cousine", bg: "братовчедка", plural: "die Cousinen" },
-  { lesson: 4, topic: "Family", de: "die Großeltern", bg: "баба и дядо", plural: "only plural" },
-  { lesson: 4, topic: "Family", de: "die Großmutter", bg: "баба", plural: "die Großmütter" },
-  { lesson: 4, topic: "Family", de: "der Großvater", bg: "дядо", plural: "die Großväter" },
-  { lesson: 4, topic: "Family", de: "der Onkel", bg: "чичо", plural: "die Onkel" },
-  { lesson: 4, topic: "Family", de: "die Tante", bg: "леля", plural: "die Tanten" },
-  { lesson: 4, topic: "Family", de: "die Familie", bg: "семейство", plural: "die Familien" },
-
-  { lesson: 4, topic: "Pets", de: "der Hamster", bg: "хамстер", plural: "die Hamster" },
-  { lesson: 4, topic: "Pets", de: "der Hund", bg: "куче", plural: "die Hunde" },
-  { lesson: 4, topic: "Pets", de: "der Kanarienvogel", bg: "канарче", plural: "die Kanarienvögel" },
-  { lesson: 4, topic: "Pets", de: "das Kaninchen", bg: "зайче", plural: "die Kaninchen" },
-  { lesson: 4, topic: "Pets", de: "die Katze", bg: "котка", plural: "die Katzen" },
-  { lesson: 4, topic: "Pets", de: "der Labrador", bg: "лабрадор", plural: "die Labradore" },
-  { lesson: 4, topic: "Pets", de: "das Meerschweinchen", bg: "морско свинче", plural: "die Meerschweinchen" },
-  { lesson: 4, topic: "Pets", de: "das Tier", bg: "животно", plural: "die Tiere" },
-
-  { lesson: 4, topic: "Daily routine", de: "aufräumen", bg: "подреждам" },
-  { lesson: 4, topic: "Daily routine", de: "aufstehen", bg: "ставам" },
-  { lesson: 4, topic: "Daily routine", de: "das Bett machen", bg: "оправям леглото" },
-  { lesson: 4, topic: "Daily routine", de: "ins Bad gehen", bg: "отивам в банята" },
-  { lesson: 4, topic: "Daily routine", de: "duschen", bg: "взимам душ" },
-  { lesson: 4, topic: "Daily routine", de: "das Frühstück vorbereiten", bg: "приготвям закуската" },
-  { lesson: 4, topic: "Daily routine", de: "zur Bushaltestelle laufen", bg: "отивам до автобусната спирка" },
-  { lesson: 4, topic: "Daily routine", de: "zur Schule fahren", bg: "отивам на училище" },
-  { lesson: 4, topic: "Daily routine", de: "anfangen", bg: "започвам" },
-  { lesson: 4, topic: "Daily routine", de: "einkaufen", bg: "пазарувам" },
-  { lesson: 4, topic: "Daily routine", de: "nach Hause zurückkommen", bg: "връщам се вкъщи" },
-  { lesson: 4, topic: "Daily routine", de: "Hausaufgaben machen", bg: "правя домашните си" },
-  { lesson: 4, topic: "Daily routine", de: "jemanden anrufen", bg: "обаждам се на някого" },
-  { lesson: 4, topic: "Daily routine", de: "fernsehen", bg: "гледам телевизия" },
-  { lesson: 4, topic: "Daily routine", de: "schlafen", bg: "спя" },
-
-  { lesson: 4, topic: "Hobbies", de: "einen Ausflug machen", bg: "отивам на излет" },
-  { lesson: 4, topic: "Hobbies", de: "ausgehen", bg: "излизам" },
-  { lesson: 4, topic: "Hobbies", de: "Besuch haben", bg: "имам гости" },
-  { lesson: 4, topic: "Hobbies", de: "chatten", bg: "чатя" },
-  { lesson: 4, topic: "Hobbies", de: "in die Disco gehen", bg: "отивам на дискотека" },
-  { lesson: 4, topic: "Hobbies", de: "ins Fitnessstudio gehen", bg: "отивам на фитнес" },
-  { lesson: 4, topic: "Hobbies", de: "Freunde besuchen", bg: "посещавам приятели" },
-  { lesson: 4, topic: "Hobbies", de: "Freunde treffen", bg: "срещам се с приятели" },
-  { lesson: 4, topic: "Hobbies", de: "Fußball spielen", bg: "играя футбол" },
-  { lesson: 4, topic: "Hobbies", de: "Gitarre spielen", bg: "свиря на китара" },
-  { lesson: 4, topic: "Hobbies", de: "mitgehen", bg: "отивам (с някого)" },
-  { lesson: 4, topic: "Hobbies", de: "auf Partys gehen", bg: "ходя на партита" },
-  { lesson: 4, topic: "Hobbies", de: "Rad fahren", bg: "карам колело" },
-  { lesson: 4, topic: "Hobbies", de: "relaxen", bg: "релаксирам" },
-  { lesson: 4, topic: "Hobbies", de: "schwimmen", bg: "плувам" },
-  { lesson: 4, topic: "Hobbies", de: "shoppen", bg: "пазарувам" },
-  { lesson: 4, topic: "Hobbies", de: "Sport treiben", bg: "спортувам" },
-  { lesson: 4, topic: "Hobbies", de: "im Internet surfen", bg: "сърфирам в интернет" },
-  { lesson: 4, topic: "Hobbies", de: "tanzen", bg: "танцувам" },
-  { lesson: 4, topic: "Hobbies", de: "trainieren", bg: "тренирам" },
-  { lesson: 4, topic: "Hobbies", de: "Volleyball spielen", bg: "играя волейбол" },
-
-  { lesson: 4, topic: "Meeting places", de: "die Disco", bg: "дискотека", plural: "die Discos" },
-  { lesson: 4, topic: "Meeting places", de: "in der Disco", bg: "в дискотеката" },
-  { lesson: 4, topic: "Meeting places", de: "das Jugendzentrum", bg: "младежки център", plural: "die Jugendzentren" },
-  { lesson: 4, topic: "Meeting places", de: "im Jugendzentrum", bg: "в младежкия център" },
-  { lesson: 4, topic: "Meeting places", de: "das Konzert", bg: "концерт", plural: "die Konzerte" },
-  { lesson: 4, topic: "Meeting places", de: "im Konzert", bg: "на концерт" },
-  { lesson: 4, topic: "Meeting places", de: "das Kino", bg: "кино", plural: "die Kinos" },
-  { lesson: 4, topic: "Meeting places", de: "im Kino", bg: "на кино" },
-  { lesson: 4, topic: "Meeting places", de: "die Party", bg: "парти, купон", plural: "die Partys" },
-  { lesson: 4, topic: "Meeting places", de: "auf der Party", bg: "на партито" },
-  { lesson: 4, topic: "Meeting places", de: "der Sportplatz", bg: "спортна площадка", plural: "die Sportplätze" },
-  { lesson: 4, topic: "Meeting places", de: "auf dem Sportplatz", bg: "на спортната площадка" },
-
-  { lesson: 4, topic: "Adjectives", de: "bissig", bg: "хапещ" },
-  { lesson: 4, topic: "Adjectives", de: "Der Hund ist bissig.", bg: "Кучето е хапливо." },
-  { lesson: 4, topic: "Adjectives", de: "bunt", bg: "шарен" },
-  { lesson: 4, topic: "Adjectives", de: "frei", bg: "свободен" },
-  { lesson: 4, topic: "Adjectives", de: "freundlich", bg: "любезен, мил" },
-  { lesson: 4, topic: "Adjectives", de: "groß", bg: "голям" },
-  { lesson: 4, topic: "Adjectives", de: "klein", bg: "малък" },
-  { lesson: 4, topic: "Adjectives", de: "ruhig", bg: "спокоен" },
-  { lesson: 4, topic: "Adjectives", de: "schnell", bg: "бърз" },
-  { lesson: 4, topic: "Adjectives", de: "schön", bg: "хубав" },
-  { lesson: 4, topic: "Adjectives", de: "teuer", bg: "скъп" },
-  { lesson: 4, topic: "Adjectives", de: "tierlieb", bg: "който обича животни" },
-  { lesson: 4, topic: "Adjectives", de: "typisch", bg: "типичен" },
-
-  { lesson: 4, topic: "Colours", de: "blau", bg: "син" },
-  { lesson: 4, topic: "Colours", de: "braun", bg: "кафяв" },
-  { lesson: 4, topic: "Colours", de: "gelb", bg: "жълт" },
-  { lesson: 4, topic: "Colours", de: "grün", bg: "зелен" },
-  { lesson: 4, topic: "Colours", de: "rot", bg: "червен" },
-  { lesson: 4, topic: "Colours", de: "schwarz", bg: "черен" },
-  { lesson: 4, topic: "Colours", de: "weiß", bg: "бял" },
-
-  { lesson: 4, topic: "Important sentences", de: "Hast du Zeit?", bg: "Имаш ли време?" },
-  { lesson: 4, topic: "Important sentences", de: "Ich habe keine Zeit.", bg: "Нямам време." },
-  { lesson: 4, topic: "Important sentences", de: "Vielleicht.", bg: "Може би." },
-  { lesson: 4, topic: "Important sentences", de: "Das geht nicht.", bg: "Не става." },
-  { lesson: 4, topic: "Important sentences", de: "Ich kann leider nicht.", bg: "За съжаление не мога." },
-  { lesson: 4, topic: "Important sentences", de: "Es tut mir leid.", bg: "Съжалявам." },
-  { lesson: 4, topic: "Important sentences", de: "Mal sehen.", bg: "Ще видим." },
-  { lesson: 4, topic: "Important sentences", de: "Ich weiß noch nicht.", bg: "Още не знам." },
-  { lesson: 4, topic: "Important sentences", de: "Klar!", bg: "Ясно!" },
-
-  { lesson: 4, topic: "Important words", de: "deswegen", bg: "затова" }
-];
+const RAW = `
+#1
+@Begrüßung und Verabschiedung|Поздрави и сбогуване
+Hallo!|Здравей!
+Hi!|Здрасти!
+Grüß dich!|Здравей!||Разговорно, особено в Южна Германия и Австрия.
+Tschüss!|Чао!||Неформално сбогуване – с приятели.
+Bis bald!|До скоро!
+Guten Morgen!|Добро утро!
+Guten Tag!|Добър ден!
+Guten Abend!|Добър вечер!
+Gute Nacht!|Лека нощ!||Казва се преди лягане, не като поздрав вечер.
+Auf Wiedersehen!|Довиждане!||Учтиво, официално сбогуване.
+@Wohlbefinden|Как си?
+Wie geht es dir?|Как си?||Към приятел или дете (du).
+Wie geht es Ihnen?|Как сте?||Учтива форма (Sie) – Ihnen винаги с главна буква.
+Ausgezeichnet.|Отлично.
+Gut.|Добре.
+Fantastisch.|Фантастично.
+Prima.|Чудесно.
+Super.|Супер.
+Toll.|Страхотно.
+Es geht.|Бива.
+Nicht besonders gut.|Не особено добре.
+So lala.|Горе-долу.
+Katastrophal.|Катастрофално.
+Schlecht.|Зле.
+@Zahlen|Числа
+null|нула
+eins|едно||При броене: eins. Пред съществително: ein (ein Buch).
+zwei|две
+drei|три
+vier|четири
+fünf|пет
+sechs|шест||Произнася се „зекс“.
+sieben|седем
+acht|осем
+neun|девет
+zehn|десет
+elf|единайсет
+zwölf|дванайсет
+zwanzig|двайсет||21 = einundzwanzig – първо единиците, после десетиците.
+dreißig|трийсет||Единственото с -ßig вместо -zig.
+vierzig|четиридесет
+fünfzig|петдесет
+sechzig|шейсет||Без „s“: sechzig, не sechszig.
+siebzig|седемдесет||Без „en“: siebzig, не siebenzig.
+achtzig|осемдесет
+neunzig|деветдесет
+hundert|сто
+@Fragewörter|Въпросителни думи
+wo|къде
+Wo wohnst du?|Къде живееш?
+wie|как
+Wie heißt du?|Как се казваш?
+Wie alt bist du?|На колко си години?
+Wie ist deine Handynummer?|Какъв е мобилният ти номер?
+was|какво
+Was studierst du?|Какво следваш?
+woher|откъде
+Woher kommst du?|Откъде си?
+@Wichtige Wörter|Важни думи
+arbeiten|работя
+Sie arbeitet als Kellnerin.|Тя работи като сервитьорка.
+der Beruf|професия|die Berufe
+Er ist Lehrer von Beruf.|Той е учител по професия.
+Er ist Ingenieur von Beruf.|Той е инженер по професия.
+buchstabieren|произнасям буква по буква
+Buchstabieren Sie bitte!|Кажете го буква по буква, моля!
+heißen|казвам се||ich heiße, du heißt, er/sie/es heißt
+Ich heiße …|Казвам се …
+das Hobby|хоби|die Hobbys
+Mein Hobby ist Sport.|Моето хоби е спортът.
+Mein Hobby sind Computerspiele.|Моето хоби са компютърните игри.
+kommen|идвам
+Ich komme aus …|Идвам от …
+Deutschland|Германия
+England|Англия
+Frankreich|Франция
+Italien|Италия
+Österreich|Австрия
+Bulgarien|България
+mögen|харесвам||ich mag, du magst, er/sie/es mag
+Ich mag …|Харесвам …
+Filme|филми
+Musik|музика
+Sport|спорт
+sein|съм||ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind
+Ich bin …|Аз съм …
+Mein Name ist …|Моето име е …
+… Jahre alt sein|… години съм
+Ich bin 15 Jahre alt.|На 15 години съм.
+Er ist Schüler.|Той е ученик.
+Sie ist Schülerin.|Тя е ученичка.||Женският род на професии и роли: + -in (Schüler → Schülerin).
+Er ist Student.|Той е студент.
+studieren|следвам
+Ich studiere Informatik.|Следвам информатика.
+wohnen|живея
+Ich wohne in Berlin.|Живея в Берлин.
+ja|да
+nein|не
+#2
+@Schulfächer|Учебни предмети
+das Fach|предмет|die Fächer
+die Biologie (Bio)|биология|–||Думи на -ie обикновено са die.
+die Chemie|химия|–
+das Deutsch|немски език|–||Езиците са среден род: das Deutsch, das Englisch.
+das Englisch|английски език|–
+die Erdkunde|география|–
+die Geschichte|история|die Geschichten||Geschichte значи и „разказ“.
+die Informatik|информатика|–
+die Kunst|изкуство|–
+die Mathematik (Mathe)|математика|–
+die Physik|физика|–||Думи на -ik обикновено са die.
+die Religion|религия|–
+der Sport|спорт, физкултура|–
+@Wochentage|Дни от седмицата
+der Montag|понеделник|die Montage||Всички дни са der. „В понеделник“ = am Montag.
+der Dienstag|вторник|die Dienstage
+der Mittwoch|сряда|die Mittwoche||Mitt-woch = „средата на седмицата“.
+der Donnerstag|четвъртък|die Donnerstage
+der Freitag|петък|die Freitage
+der Samstag|събота|die Samstage
+der Sonntag|неделя|die Sonntage
+@Die Zeit|Часът и времето
+beginnen|започвам
+dauern|трая, продължавам
+das Ende|край|die Enden
+zu Ende sein|свършва, приключва
+halb|половин
+halb neun|осем и половина||halb neun = 8:30 (половината към девет), а не 9:30!
+nach|след
+nach neun|след девет
+spät|късен, късно
+Wie spät ist es?|Колко е часът?
+die Stunde|час|die Stunden||Stunde = 60 минути или учебен час. Часът на часовника е Uhr.
+die Uhr|часовник|die Uhren||Значи и „час“ при казване на часа: um 8 Uhr.
+um 8 Uhr|в 8 часа
+Um wie viel Uhr?|В колко часа?
+das Viertel|четвърт|die Viertel
+Es ist (ein) Viertel vor drei.|Три без петнайсет е.||= 2:45. Viertel nach drei = 3:15.
+von … bis|от … до
+vor|пред, преди
+vor eins / ein Uhr|преди един
+wann|кога
+die Woche|седмица|die Wochen
+in der Woche|през седмицата
+@In der Schule|В училище
+die Aufgabe|задача|die Aufgaben
+Aufgaben lösen|решавам задачи
+die Aussprache|произношение|die Aussprachen
+die Aussprache üben|упражнявам произношението
+das Bild|картина|die Bilder
+Bilder malen|рисувам картини
+der Computer|компютър|die Computer
+am Computer arbeiten|работя на компютъра
+der Dialog|диалог|die Dialoge
+Dialoge spielen|разигравам диалози
+das Experiment|експеримент|die Experimente||Думи на -ment обикновено са das.
+Experimente machen|правя експерименти
+die Gymnastik|гимнастика|–
+Gymnastik machen|правя гимнастика
+das Internet|интернет|–
+im Internet surfen|сърфирам в интернет
+das Labor|лаборатория|die Labore
+im Labor arbeiten|работя в лаборатория
+die Lektüre|четиво|die Lektüren
+über Lektüren diskutieren|обсъждам литературни произведения
+lernen|уча
+die Literatur|литература|die Literaturen
+Literatur lesen|чета литературни произведения
+malen|рисувам с бои, боядисвам||malen = с бои; zeichnen = с молив.
+programmieren|програмирам
+rechnen|смятам
+der Satz|изречение|die Sätze
+einen Satz bilden|образувам изречение
+der Text|текст|die Texte
+turnen|правя гимнастика
+die Vokabel|лексика, дума|die Vokabeln
+Vokabeln lernen|уча думи
+der Volleyball|волейбол|–
+Volleyball spielen|играя волейбол
+zeichnen|рисувам, скицирам||zeichnen = с молив; malen = с бои.
+@Schulsachen|Училищни пособия
+der Bleistift|молив|die Bleistifte
+das Buch|книга|die Bücher
+das Federmäppchen|несесер|die Federmäppchen||Умалителните на -chen са винаги das.
+das Heft|тетрадка|die Hefte
+der Kugelschreiber|химикалка|die Kugelschreiber||Разговорно: der Kuli.
+das Lineal|линийка|die Lineale
+das Notizbuch|бележник|die Notizbücher||Сложна дума: родът е от последната част (das Buch).
+der Ordner|папка, класьор|die Ordner
+der Radiergummi|гумичка|die Radiergummis
+die Schultasche|училищна чанта|die Schultaschen
+der Spitzer|острилка|die Spitzer
+das Tablet|таблет|die Tablets
+der Taschenrechner|джобен калкулатор|die Taschenrechner
+die Turnhose|спортни панталони|die Turnhosen
+die Turnschuhe|спортни обувки, маратонки|nur Pl.
+der USB-Stick|флашка|die USB-Sticks
+der Zeichenblock|блокче за рисуване|die Zeichenblöcke
+der Zirkel|пергел|die Zirkel
+@Adjektive|Прилагателни
+blöd|глупав, тъп
+cool|готин
+doof|тъп
+interessant|интересен
+klasse|супер||Не се изменя: ein klasse Film.
+langweilig|скучен
+leicht|лесен
+nötig|нужен
+schwer|сложен, тежък
+schwierig|труден
+toll|страхотен
+unnötig|ненужен, непотребен||un- = не- (nötig → unnötig).
+@Schulräume|Училищни помещения
+die Aula|аула|die Aulen
+die Bibliothek|библиотека|die Bibliotheken
+die Cafeteria|ресторант на самообслужване|die Cafeterias
+das Chemielabor|лаборатория по химия|die Chemielabore
+der Informatikraum|зала за информатика|die Informatikräume
+das Lehrerzimmer|учителска стая|die Lehrerzimmer
+das Sekretariat|секретариат|die Sekretariate
+die Sporthalle|спортна зала|die Sporthallen
+die Toilette|тоалетна|die Toiletten
+die Treppe|стълби|die Treppen
+@Ortsangaben|Къде се намира?
+das Erdgeschoss|партер|die Erdgeschosse
+im Erdgeschoss|на партера
+der Stock|етаж|die Stockwerke||В Германия партерът не се брои: erster Stock е етажът над партера.
+im ersten / zweiten Stock|на първия / втория етаж
+links|вляво, отляво
+oben|горе
+rechts|вдясно, отдясно
+unten|долу
+@Wichtige Wörter|Важни думи
+brauchen|нуждая се
+finden|намирам
+Wie findest du das Fach?|Как намираш предмета?
+Ich finde das Fach langweilig.|Намирам предмета за скучен.
+der Geldbeutel|портмоне|die Geldbeutel
+haben|имам||ich habe, du hast, er/sie/es hat
+die Pausenbrotbox|кутия за храна (закуска в училище)|die Pausenbrotboxen
+die Schule|училище|die Schulen
+Spaß machen|доставям удоволствие
+Das macht mir Spaß.|Това ми доставя удоволствие.
+der Stundenplan|седмична програма|die Stundenpläne
+suchen|търся
+der Unterricht|учебен час, обучение, занятия|nur Sg.
+die Zahl|число|die Zahlen
+#3
+@Essen|Храна
+der Apfel|ябълка|die Äpfel
+die Banane|банан|die Bananen
+die Bratwurst|братвурст (пържена наденица)|die Bratwürste
+das Brot|хляб|die Brote
+das Brötchen|хлебче|die Brötchen||-chen → das.
+die Butter|масло|–
+das Ei|яйце|die Eier
+der Fisch|риба|die Fische
+das Fleisch|месо|–
+das Gemüse|зеленчуци|nur Sg.||В немски е единствено число: Das Gemüse ist frisch.
+die Gurke|краставица|die Gurken
+der Hamburger|хамбургер|die Hamburger
+der Honig|мед|die Honige
+der Joghurt|кисело мляко, йогурт|die Joghurts
+die Kartoffel|картоф|die Kartoffeln
+der Kaffee|кафе|die Kaffees
+der Kakao|какао|die Kakaos
+der Käse|сирене, кашкавал|die Käse
+die Konfitüre|конфитюр|die Konfitüren
+das Kotelett|котлет|die Koteletts
+der Kuchen|сладкиш|die Kuchen
+das Mehl|брашно|–
+die Milch|мляко|–
+der Milchreis|мляко с ориз|–
+das Obst|плодове|nur Sg.||В немски е единствено число: das Obst.
+der Paprika|чушка|die Paprika
+der Pfannkuchen|палачинка, поничка|die Pfannkuchen
+die Pizza|пица|die Pizzas / die Pizzen
+die Pommes frites|пържени картофи|nur Pl.||Разговорно: die Pommes.
+das Rührei|бъркани яйца|die Rühreier
+der Saft|сок|die Säfte
+der Salat|салата|die Salate
+die Salzstange|солета|die Salzstangen
+der Schinken|шунка|die Schinken
+das Schnitzel|шницел|die Schnitzel
+die Schokolade|шоколад|die Schokoladen
+der Schokoriegel|шоколадово блокче|die Schokoriegel
+die Soße|сос|die Soßen
+das Spiegelei|яйце на очи|die Spiegeleier||Spiegel (огледало) + Ei (яйце).
+das Steak|пържола|die Steaks
+die Suppe|супа|die Suppen
+die Süßigkeiten|сладки, сладкиши|nur Pl.
+der Tee|чай|die Tees
+die Tomate|домат|die Tomaten
+die Wurst|салам, колбас|die Würste
+der Zucker|захар|–
+@Essenszeiten|Хранения
+die Mahlzeit|ядене, хранене|die Mahlzeiten
+das Frühstück|закуска|die Frühstücke
+zum Frühstück|на закуска
+frühstücken|закусвам
+das Mittagessen|обяд|die Mittagessen
+zu Mittag essen|обядвам
+das Abendessen|вечеря|die Abendessen
+zu Abend essen|вечерям
+@Tageszeit|Части от деня
+der Morgen|утро, сутрин|die Morgen
+am Morgen / morgens|сутрин
+der Mittag|обед, пладне|die Mittage
+am Mittag / mittags|по обед
+der Abend|вечер|die Abende
+am Abend / abends|вечер||Частите от деня са der: der Morgen, der Mittag, der Abend (но die Nacht).
+@Geschäfte|Магазини
+die Bäckerei|пекарна|die Bäckereien||Думи на -ei са винаги die.
+in der Bäckerei|в пекарната
+der Markt|пазар|die Märkte
+auf dem Markt|на пазара
+die Metzgerei|месарница|die Metzgereien
+in der Metzgerei|в месарницата
+der Supermarkt|супермаркет|die Supermärkte
+im Supermarkt|в супермаркета
+der Tante-Emma-Laden|квартална бакалия|die Tante-Emma-Läden
+im Tante-Emma-Laden|в кварталната бакалия
+@Lokale|Заведения
+das Café|кафене|die Cafés
+im Café|в кафенето
+die Imbissbude|снек-бар|die Imbissbuden
+an der Imbissbude|на снек-бара
+die Mensa|менза, стол|die Mensas / die Mensen
+in der Mensa|в мензата, в стола
+die Pizzeria|пицария|die Pizzerias
+in der Pizzeria|в пицарията
+das Restaurant|ресторант|die Restaurants
+im Restaurant|в ресторанта
+@Geschmack|Вкус
+bitter|горчив
+fade|безвкусен, блудкав
+fett|тлъст, мазен
+mager|постен
+mild|без силно изразен вкус
+pikant|пикантен
+sauer|кисел
+salzig|солен
+scharf|лютив
+süß|сладък
+weich|мек
+würzig|ароматен
+@Wichtige Wörter|Важни думи
+alles|всичко
+Das ist alles.|Това е всичко.
+bestellen|поръчвам
+essen|ям||ich esse, du isst, er/sie/es isst
+das Essen|ядене|–
+etwas|нещо
+Möchten Sie noch etwas?|Искате ли още нещо?
+gern|с удоволствие||Ich trinke gern Tee. = Обичам да пия чай.
+Ich hätte gern …|Бих искал …||Учтив начин да поръчаш: Ich hätte gern einen Tee.
+gesund|здрав
+das Haus|къща|die Häuser
+zu Hause|у дома
+immer|винаги
+kalt|студен
+kaufen|купувам
+kochen|готвя
+kosten|струвам
+Was kostet das?|Колко струва това?
+lange|дълго
+das Lieblingsessen|любима храна|–
+das Lieblingsgetränk|любима напитка|die Lieblingsgetränke
+mögen|обичам, харесвам||ich mag, du magst, er/sie/es mag
+oft|често
+selten|рядко
+trinken|пия
+der Vegetarier|вегетарианец|die Vegetarier
+warm|топъл
+wünschen|пожелавам
+Was wünschen Sie (bitte)?|Какво ще желаете?
+#4
+@Familie und Verwandte|Семейство и роднини
+der Bruder|брат|die Brüder
+die Schwester|сестра|die Schwestern
+die Zwillingsschwester|сестра близначка|die Zwillingsschwestern
+das Einzelkind|единствено дете|die Einzelkinder
+die Geschwister|братя и сестри|nur Pl.
+die Eltern|родители|nur Pl.
+der Vater|баща|die Väter
+die Mutter|майка|die Mütter
+der Sohn|син|die Söhne
+die Tochter|дъщеря|die Töchter
+der Cousin|братовчед|die Cousins||Произнася се „кузен“, както на френски.
+die Cousine|братовчедка|die Cousinen
+die Großeltern|баба и дядо|nur Pl.
+die Großmutter|баба|die Großmütter||Разговорно: die Oma.
+der Großvater|дядо|die Großväter||Разговорно: der Opa.
+der Onkel|чичо|die Onkel
+die Tante|леля|die Tanten
+die Familie|семейство|die Familien
+@Haustiere|Домашни любимци
+der Hamster|хамстер|die Hamster
+der Hund|куче|die Hunde
+der Kanarienvogel|канарче|die Kanarienvögel
+das Kaninchen|зайче|die Kaninchen||-chen → das.
+die Katze|котка|die Katzen
+der Labrador|лабрадор|die Labradore
+das Meerschweinchen|морско свинче|die Meerschweinchen
+das Tier|животно|die Tiere
+@Der Tagesablauf|Дневен режим
+aufräumen|подреждам
+aufstehen|ставам
+das Bett machen|оправям леглото
+ins Bad gehen|отивам в банята
+duschen|взимам душ
+das Frühstück vorbereiten|приготвям закуската
+zur Bushaltestelle laufen|отивам до автобусната спирка
+zur Schule fahren|отивам на училище
+anfangen|започвам
+einkaufen|пазарувам
+nach Hause zurückkommen|връщам се вкъщи
+Hausaufgaben machen|правя домашните си
+jemanden anrufen|обаждам се на някого
+fernsehen|гледам телевизия
+schlafen|спя
+@Interessen und Hobbys|Интереси и хобита
+einen Ausflug machen|отивам на излет
+ausgehen|излизам
+Besuch haben|имам гости
+chatten|чатя
+in die Disco gehen|отивам на дискотека
+ins Fitnessstudio gehen|отивам на фитнес
+Freunde besuchen|посещавам приятели
+Freunde treffen|срещам се с приятели
+Fußball spielen|играя футбол
+Gitarre spielen|свиря на китара
+mitgehen|отивам (с някого)
+auf Partys gehen|ходя на партита
+Rad fahren|карам колело
+relaxen|релаксирам
+schwimmen|плувам
+shoppen|пазарувам
+Sport treiben|спортувам
+im Internet surfen|сърфирам в интернет
+tanzen|танцувам
+trainieren|тренирам
+Volleyball spielen|играя волейбол
+@Treffpunkte|Места за срещи
+die Disco|дискотека|die Discos
+in der Disco|в дискотеката
+das Jugendzentrum|младежки център|die Jugendzentren
+im Jugendzentrum|в младежкия център
+das Konzert|концерт|die Konzerte
+im Konzert|на концерт
+das Kino|кино|die Kinos
+im Kino|на кино
+die Party|парти, купон|die Partys
+auf der Party|на партито
+der Sportplatz|спортна площадка|die Sportplätze
+auf dem Sportplatz|на спортната площадка
+@Adjektive|Прилагателни
+bissig|хапещ
+Der Hund ist bissig.|Кучето е хапливо.
+bunt|шарен
+frei|свободен
+freundlich|любезен, мил
+groß|голям
+klein|малък
+ruhig|спокоен
+schnell|бърз
+schön|хубав
+teuer|скъп
+tierlieb|който обича животни
+typisch|типичен
+@Farben|Цветове
+blau|син
+braun|кафяв
+gelb|жълт
+grün|зелен
+rot|червен
+schwarz|черен
+weiß|бял
+@Wichtige Sätze|Важни изрази
+Hast du Zeit?|Имаш ли време?
+Ich habe keine Zeit.|Нямам време.
+Vielleicht.|Може би.
+Das geht nicht.|Не става.
+Ich kann leider nicht.|За съжаление не мога.
+Es tut mir leid.|Съжалявам.
+Mal sehen.|Ще видим.
+Ich weiß noch nicht.|Още не знам.
+Klar!|Ясно!
+@Wichtige Wörter|Важни думи
+deswegen|затова
+`;
