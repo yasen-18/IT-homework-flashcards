@@ -1,6 +1,3 @@
-/* One stylesheet for every page: it makes the site look like Windows XP */
-
-/* ===== Page and wallpaper ===== */
 body {
   margin: 0;
   height: 100vh;
@@ -21,7 +18,6 @@ input {
   border: 1px solid #7f9db9;
 }
 
-/* ===== Desktop icons ===== */
 .icons {
   position: absolute;
   top: 10px;
@@ -56,7 +52,6 @@ input {
   background: rgba(49, 106, 197, 0.5);
 }
 
-/* ===== Window ===== */
 .window {
   position: absolute;
   top: 20px;
@@ -70,14 +65,6 @@ input {
   border-radius: 8px 8px 0 0;
   background: #ece9d8;
   box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.5);
-}
-
-.window.maximized {
-  top: 0;
-  bottom: 40px;
-  left: 0;
-  right: 0;
-  max-width: none;
 }
 
 .title-bar {
@@ -116,7 +103,6 @@ input {
   border-top: 1px solid #aca899;
 }
 
-/* ===== Menu bar (Home and To-do pages) ===== */
 nav ul {
   display: flex;
   margin: 0;
@@ -137,7 +123,6 @@ nav a:hover {
   color: white;
 }
 
-/* ===== White area inside the window ===== */
 .main {
   flex: 1;
   overflow: auto;
@@ -157,7 +142,6 @@ h2 {
   font-weight: normal;
 }
 
-/* ===== Home page: the two programs ===== */
 .programs {
   display: flex;
   gap: 16px;
@@ -186,7 +170,6 @@ h2 {
   color: #0c32a0;
 }
 
-/* ===== To-do page ===== */
 #task {
   width: 300px;
   font-size: 15px;
@@ -218,175 +201,6 @@ h2 {
   text-decoration: line-through;
 }
 
-/* ===== Flashcards page: tabs ===== */
-.tabs {
-  display: flex;
-  gap: 2px;
-  padding: 8px 8px 0;
-}
-
-.tabs button {
-  padding: 6px 12px;
-  border: 1px solid #919b9c;
-  border-bottom: none;
-  border-radius: 3px 3px 0 0;
-  background: #f4f3ee;
-}
-
-.tabs button.active {
-  border-top: 3px solid #ffc83c;
-  background: white;
-  font-weight: bold;
-}
-
-.toolbar {
-  padding: 8px;
-}
-
-.content {
-  flex: 1;
-  overflow: auto;
-  margin: 0 8px;
-  padding: 16px;
-  border: 1px solid #919b9c;
-  background: white;
-  text-align: center;
-}
-
-/* ===== Flashcard ===== */
-.card {
-  max-width: 500px;
-  min-height: 200px;
-  margin: 0 auto 16px;
-  padding: 20px;
-  border: 2px solid #0831d9;
-  border-radius: 6px;
-  cursor: pointer;
-  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
-}
-
-.card.flipped {
-  animation: flip 0.3s;
-}
-
-@keyframes flip {
-  from { transform: rotateY(90deg); }
-  to   { transform: rotateY(0deg); }
-}
-
-.word {
-  margin: 16px 0;
-  font-size: 40px;
-}
-
-.answer {
-  font-size: 28px;
-  color: #0831d9;
-}
-
-.small {
-  color: gray;
-  font-size: 12px;
-}
-
-/* ===== Buttons and answers ===== */
-.buttons button,
-.option,
-.next {
-  margin: 4px;
-  padding: 8px 16px;
-  font-size: 15px;
-  border: 1px solid #003c74;
-  border-radius: 3px;
-  background: linear-gradient(white, #ece9d8);
-}
-
-.buttons button:hover,
-.option:hover,
-.next:hover {
-  border-color: #e5a01a;
-}
-
-.option {
-  display: block;
-  width: 300px;
-  margin: 6px auto;
-}
-
-.correct {
-  color: green;
-  font-weight: bold;
-}
-
-.wrong {
-  color: red;
-  font-weight: bold;
-}
-
-/* ===== Dictionary table ===== */
-table {
-  width: 100%;
-  margin-top: 10px;
-  border-collapse: collapse;
-  text-align: left;
-}
-
-th {
-  background: #ece9d8;
-}
-
-th, td {
-  padding: 4px 8px;
-  border-bottom: 1px solid #eee;
-}
-
-tr.learned {
-  background: #dff5df;
-}
-
-/* ===== Start menu ===== */
-.start-menu {
-  display: none;
-  position: absolute;
-  bottom: 40px;
-  left: 0;
-  width: 220px;
-  border: 2px solid #0a3fb4;
-  border-radius: 8px 8px 0 0;
-  background: white;
-}
-
-.start-menu.open {
-  display: block;
-}
-
-.start-header {
-  padding: 10px;
-  color: white;
-  font-weight: bold;
-  background: #1f5ed8;
-}
-
-.start-menu button,
-.start-menu a {
-  display: block;
-  width: 100%;
-  padding: 8px 12px;
-  border: none;
-  background: none;
-  color: black;
-  font-size: 14px;
-  text-align: left;
-  text-decoration: none;
-}
-
-.start-menu button:hover,
-.start-menu a:hover {
-  background: #316ac5;
-  color: white;
-}
-
-/* ===== Taskbar ===== */
 .taskbar {
   position: absolute;
   bottom: 0;
@@ -420,29 +234,4 @@ tr.learned {
   color: white;
   font-size: 14px;
   background: #3c81f3;
-}
-
-.clock {
-  margin-left: auto;
-  padding: 0 16px;
-  color: white;
-}
-
-/* ===== Small screens (phones) ===== */
-@media (max-width: 700px) {
-  .icons {
-    display: none;
-  }
-
-  .window {
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 40px;
-    border-radius: 0;
-  }
-
-  .option {
-    width: 100%;
-  }
 }

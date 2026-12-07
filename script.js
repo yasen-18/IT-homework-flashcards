@@ -1,5 +1,5 @@
 const CARDS = [];
-(function parse(){
+(function () {
   let L = 0, cat = '', catBg = '';
   RAW.split('\n').forEach(line => {
     line = line.trim(); if (!line) return;

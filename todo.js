@@ -1,5 +1,3 @@
-// The to-do list: type a task, press Add (or Enter), tick it when it is done.
-
 const input = document.getElementById("task");
 const list = document.getElementById("list");
 
@@ -10,7 +8,6 @@ function addTask() {
     return;
   }
 
-  // A new line in the list: a checkbox and the task text
   const li = document.createElement("li");
   const checkbox = document.createElement("input");
   checkbox.type = "checkbox";

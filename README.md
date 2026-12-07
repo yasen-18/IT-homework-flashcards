@@ -1,7 +1,9 @@
-# School helper
+# IT homework – flashcards
 
-A small school website with German-Bulgarian flashcards and a to-do list.
+A small school website in plain HTML, CSS and JavaScript:
 
-Live site: https://matcub.github.io/ficwaffle.github.io/
+- **Flashcards** – German–Bulgarian words from Lektion 1–4 with cards, a quiz, typing practice, der/die/das and a dictionary
+- **To-do list** – add tasks and tick them off
+- **Home** – links to both
 
-New to the code? Read [LEARNING.md](LEARNING.md) — a 7-day guide to every file, with a tickable checklist.
+Open `index.html` in a browser.
